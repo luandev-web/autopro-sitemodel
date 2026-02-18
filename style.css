@@ -301,7 +301,7 @@ ul {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: url('img/hero-bg.jpeg') center center / cover no-repeat;
+    background: url('hero-bg.jpeg') center center / cover no-repeat;
     padding-top: 75px;
 }
 
